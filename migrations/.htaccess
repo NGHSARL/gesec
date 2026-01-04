@@ -1,0 +1,4 @@
+# Deny access to migrations directory
+Order Deny,Allow
+Deny from all
+
